@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="rmb">
+    <Package name="mbav">
+        <Key ID="STR_rmb_mbav_carrier_flecktarn">
+            <English>MOBAST (Flecktarn) Carrier</English>
+            <German>MOBAST (Flecktarn) Träger</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_carrier_multitarn">
+            <English>MOBAST (Multitarn) Carrier</English>
+            <German>MOBAST (Multitarn) Träger</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_carrier_tropentarn">
+            <English>MOBAST (Tropentarn) Carrier</English>
+            <German>MOBAST (Tropentarn) Träger</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_grenadier_flecktarn">
+            <English>MOBAST (Flecktarn) Grenadier</English>
+            <German>MOBAST (Flecktarn) Grenadier</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_grenadier_multitarn">
+            <English>MOBAST (Multitarn) Grenadier</English>
+            <German>MOBAST (Multitarn) Grenadier</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_grenadier_tropentarn">
+            <English>MOBAST (Tropentarn) Grenadier</English>
+            <German>MOBAST (Tropentarn) Grenadier</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_light_flecktarn">
+            <English>MOBAST (Flecktarn) Light</English>
+            <German>MOBAST (Flecktarn) Leicht</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_light_multitarn">
+            <English>MOBAST (Multitarn) Light</English>
+            <German>MOBAST (Multitarn) Leicht</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_light_tropentarn">
+            <English>MOBAST (Tropentarn) Light</English>
+            <German>MOBAST (Tropentarn) Leicht</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_machinegunner_flecktarn">
+            <English>MOBAST (Flecktarn) Machine Gunner</English>
+            <German>MOBAST (Flecktarn) MG-Schütze</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_machinegunner_multitarn">
+            <English>MOBAST (Multitarn) Machine Gunner</English>
+            <German>MOBAST (Multitarn) MG-Schütze</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_machinegunner_tropentarn">
+            <English>MOBAST (Tropentarn) Machine Gunner</English>
+            <German>MOBAST (Tropentarn) MG-Schütze</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_medic_flecktarn">
+            <English>MOBAST (Flecktarn) Medic</English>
+            <German>MOBAST (Flecktarn) Sanitäter</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_medic_multitarn">
+            <English>MOBAST (Multitarn) Medic</English>
+            <German>MOBAST (Multitarn) Sanitäter</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_medic_tropentarn">
+            <English>MOBAST (Tropentarn) Medic</English>
+            <German>MOBAST (Tropentarn) Sanitäter</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_rifleman_flecktarn">
+            <English>MOBAST (Flecktarn) Rifleman</English>
+            <German>MOBAST (Flecktarn) Schütze</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_rifleman_multitarn">
+            <English>MOBAST (Multitarn) Rifleman</English>
+            <German>MOBAST (Multitarn) Schütze</German>
+        </Key>
+        <Key ID="STR_rmb_mbav_rifleman_tropentarn">
+            <English>MOBAST (Tropentarn) Rifleman</English>
+            <German>MOBAST (Tropentarn) Schütze</German>
+        </Key>
+    </Package>
+</Project>

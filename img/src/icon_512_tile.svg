@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>rhs-mobast</title>
+<rect width="512" height="512" rx="0" fill="#161A1F"/>
+<g transform="translate(56.00 56.00) scale(2.00000)" color="#FFFFFF" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="92"/>
+<path d="M66 42 H84 V56 C84 66 116 66 116 56 V42 H134 V70 L140 80 V148 H60 V80 L66 70 Z"/>
+<path d="M60 98 H44 V136 H60 M140 98 H156 V136 H140"/>
+<path d="M60 126 H140"/>
+<circle cx="80" cy="84" r="8" fill="currentColor" stroke="none"/><circle cx="92" cy="92" r="6" fill="currentColor" stroke="none"/>
+<circle cx="119" cy="80" r="5" fill="currentColor" stroke="none"/>
+<circle cx="122" cy="103" r="8" fill="currentColor" stroke="none"/><circle cx="109" cy="109" r="5" fill="currentColor" stroke="none"/>
+<circle cx="77" cy="109" r="5" fill="currentColor" stroke="none"/>
+</g>
+</svg>

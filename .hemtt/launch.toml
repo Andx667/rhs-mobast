@@ -1,0 +1,7 @@
+[default]
+workshop = [
+    "450814997",  # CBA_A3
+    "463939057",  # ACE
+    "1200127537", # BWMod (uniforms for tools/show_vests.sqf)
+    "843577117",  # RHSUSAF (the vests)
+]

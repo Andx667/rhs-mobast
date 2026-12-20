@@ -1,0 +1,21 @@
+name = "RHS MOBAST"
+author = "Andx"
+prefix = "rmb"
+mainprefix = "z"
+
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+
+[hemtt.publish]
+description = "workshop/steam_description.md"
+changelog = "CHANGELOG.md"
+
+[files]
+include = [
+    "mod.cpp",
+    "LICENSE",
+    "README.md",
+    "img/icon_ca.paa",
+    "img/logo_ca.paa",
+]

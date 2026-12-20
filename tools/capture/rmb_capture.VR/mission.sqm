@@ -1,0 +1,67 @@
+version=12;
+class Mission
+{
+    addOns[]={"A3_Characters_F"};
+    addOnsAuto[]={"A3_Characters_F"};
+    randomSeed=1990;
+    class Intel
+    {
+        briefingName="RMB capture";
+        startWeather=0;
+        forecastWeather=0;
+        year=2035;
+        month=6;
+        day=24;
+        hour=12;
+        minute=0;
+    };
+    class Groups
+    {
+        items=1;
+        class Item0
+        {
+            side="WEST";
+            class Vehicles
+            {
+                items=1;
+                class Item0
+                {
+                    position[]={4000,0,3900};
+                    id=0;
+                    side="WEST";
+                    vehicle="B_Soldier_F";
+                    player="PLAYER COMMANDER";
+                    leader=1;
+                    skill=0.6;
+                };
+            };
+        };
+    };
+};
+class Intro
+{
+    addOns[]={};
+    addOnsAuto[]={};
+    randomSeed=1;
+    class Intel
+    {
+    };
+};
+class OutroWin
+{
+    addOns[]={};
+    addOnsAuto[]={};
+    randomSeed=1;
+    class Intel
+    {
+    };
+};
+class OutroLoose
+{
+    addOns[]={};
+    addOnsAuto[]={};
+    randomSeed=1;
+    class Intel
+    {
+    };
+};
