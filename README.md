@@ -10,7 +10,7 @@ __RHS MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with the MB
 
 ## Features
 
-- **MOBAST**: 6 vests on RHS's MBAV, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), cummerbund and pouches in camouflage. Rifleman, grenadier, machine gunner, medic, a light version and the bare carrier
+- **MOBAST**: 6 vests on RHS's MBAV, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), cummerbund and pouches in camouflage, with a subdued German flag on the chest. Rifleman, grenadier, machine gunner, medic, a light version and the bare carrier
 - All camouflage is matched to BWMod's uniforms, and the same as in CUP MOBAST
 - Every vest has armour level III. The more pouches a vest has, the more it carries and weighs
 - English and German names, an inventory picture for every vest
@@ -37,7 +37,7 @@ For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRI
 ## Credits
 
 - Vest models: [Red Hammer Studios](https://www.rhsmods.org/). They stay in RHSUSAF; this mod only refers to them.
-- All camouflage: original work, made without RHS or BWMod textures
+- All camouflage and the flag: original work, made without RHS or BWMod textures
 
 ## License
 

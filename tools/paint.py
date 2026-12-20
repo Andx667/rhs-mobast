@@ -41,7 +41,7 @@ def flag(img, corners, turned=False, light=1):
     px = np.asarray(patch.resize((w, h), Image.LANCZOS), np.float32)
     px = px * np.where((xx[:h, :w] + yy[:h, :w]) % 4 < 2, 1.05, 0.95)[..., None]    # twill
     px *= light
-    if turned: px, w, h = np.rot90(px), h, w
+    if turned: px, w, h = np.rot90(px, -1 if turned == "clockwise" else 1), h, w    # turned: True (counter-clockwise) or "clockwise"
     x, y = round(x1), round(y1)
     img = img * (1 - 0.4 * mask([box(*corners)], 4))
     img[y:y + h, x:x + w] = px

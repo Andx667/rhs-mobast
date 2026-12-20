@@ -10,7 +10,7 @@ This is an unofficial add-on and not part of RHS. Please don't report problems w
 
 # Features
 
-- **MOBAST**: 6 vests on RHS's MBAV, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), cummerbund and pouches in camouflage. Rifleman, grenadier, machine gunner, medic, a light version and the bare carrier
+- **MOBAST**: 6 vests on RHS's MBAV, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), cummerbund and pouches in camouflage, with a subdued German flag on the chest. Rifleman, grenadier, machine gunner, medic, a light version and the bare carrier
 - All camouflage is matched to BWMod's uniforms, and the same as in CUP MOBAST
 - Every vest has armour level III. The more pouches a vest has, the more it carries and weighs
 - English and German names, an inventory picture for every vest

@@ -15,5 +15,5 @@ RHS's other MBAV vests inherit from `rhsusf_mbav_light`, which itself inherits f
 
 The textures in `data/` are our own, made by `tools/make_rhs.py`:
 
-- `mbav_carrier_<camo>_co.paa` (`camo`): the carrier in plain Steingrau-Oliv, with the cummerbund (which also forms the lower front) and the front magazine pouches in camouflage.
-- `mbav_gear_<camo>_co.paa` (`camo2`): all other pouches and the radio. The German flag sits where RHS has its US flag, a part the MBAV models do not show.
+- `mbav_carrier_<camo>_co.paa` (`camo`): the carrier in plain Steingrau-Oliv, with the cummerbund (which also forms the lower front) and the front magazine pouches in camouflage, and the subdued German flag on the upper chest. The front panel lies turned on the sheet, so the flag patch is turned as well.
+- `mbav_gear_<camo>_co.paa` (`camo2`): all other pouches and the radio.
