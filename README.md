@@ -4,6 +4,8 @@
     <img src="./img/logo.png" alt="RHS MOBAST">
 </p>
 
+__Download__: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859690565)
+
 __Requires__ [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117).
 
 __RHS MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with the MBAV plate carrier of RHS: USAF. It has 6 vests, each in Flecktarn, Tropentarn and Multitarn. It is an unofficial add-on and not part of RHS. Sister mod of [CUP MOBAST](https://github.com/Andx667/cup-mobast), which does the same with CUP's CIRAS.
