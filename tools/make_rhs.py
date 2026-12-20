@@ -23,7 +23,7 @@ CAMO_PARTS = [box(990, 0, 1950, 730),    # front magazine pouches
 CARRIER = dict(
     rows=columns((150, 225, 330), 55, 270, 890) + columns((150, 225, 330), 55, 910, 1390) + columns((95, 215, 330), 55, 1400, 2000)
         + rows(1310, 1790, (1290, 1350, 1410, 1530), 40) + rows(1250, 1880, (1680, 1780, 1900), 40),
-    flag=(650, 1131, 750, 1301), turned="clockwise")    # upper chest, in the middle
+    flag=(650, 1211, 750, 1381), turned="clockwise")    # upper chest, right of the admin pouch
 GEAR = dict(
     black=[box(610, 1000, 900, 1250), box(1260, 1030, 1720, 1250), box(1580, 0, 2048, 480), box(1600, 280, 1800, 480), box(1500, 540, 1800, 1000),
            box(0, 1260, 640, 1400), box(0, 1780, 420, 2048), box(1440, 1290, 1700, 1345), box(1290, 220, 1440, 660),
