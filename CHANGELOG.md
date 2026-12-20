@@ -4,6 +4,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-20
+
 ### Added
 
 * MOBAST - Add 6 vests on RHS's MBAV, with a Steingrau-Oliv carrier, a Flecktarn cummerbund and pouches and a subdued German flag on the chest by Andx
