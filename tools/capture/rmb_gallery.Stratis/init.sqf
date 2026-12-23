@@ -52,7 +52,7 @@ setApertureNew [138, 138, 138, 1];
             default { "Fleck" };
         };
         _unit forceAddUniform ("BWA3_Uniform_" + _camo);
-        _unit addHeadgear ("BWA3_OpsCore_FastMT_" + _camo);
+        _unit addHeadgear format ["rmb_ach_%1_%2tarn", ["plain", "headset"] select (_forEachIndex % 2), ["fleck", "tropen", "multi"] select (["Fleck", "Tropen", "Multi"] find _camo)]; // both versions in turn
         _unit addVest _x;
         _unit setPosATL [_pos select 0, _pos select 1, 0];
         _unit setDir (_dir + 180 - _side * 8);

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="rmb">
+    <Package name="ach">
+        <Key ID="STR_rmb_ach_headset_flecktarn">
+            <English>MOBAST Combat Helmet (Flecktarn) Headset</English>
+            <German>MOBAST Gefechtshelm (Flecktarn) Sprechsatz</German>
+        </Key>
+        <Key ID="STR_rmb_ach_headset_green">
+            <English>MOBAST Combat Helmet (Green) Headset</English>
+            <German>MOBAST Gefechtshelm (Oliv) Sprechsatz</German>
+        </Key>
+        <Key ID="STR_rmb_ach_headset_multitarn">
+            <English>MOBAST Combat Helmet (Multitarn) Headset</English>
+            <German>MOBAST Gefechtshelm (Multitarn) Sprechsatz</German>
+        </Key>
+        <Key ID="STR_rmb_ach_headset_tropentarn">
+            <English>MOBAST Combat Helmet (Tropentarn) Headset</English>
+            <German>MOBAST Gefechtshelm (Tropentarn) Sprechsatz</German>
+        </Key>
+        <Key ID="STR_rmb_ach_plain_flecktarn">
+            <English>MOBAST Combat Helmet (Flecktarn)</English>
+            <German>MOBAST Gefechtshelm (Flecktarn)</German>
+        </Key>
+        <Key ID="STR_rmb_ach_plain_green">
+            <English>MOBAST Combat Helmet (Green)</English>
+            <German>MOBAST Gefechtshelm (Oliv)</German>
+        </Key>
+        <Key ID="STR_rmb_ach_plain_multitarn">
+            <English>MOBAST Combat Helmet (Multitarn)</English>
+            <German>MOBAST Gefechtshelm (Multitarn)</German>
+        </Key>
+        <Key ID="STR_rmb_ach_plain_tropentarn">
+            <English>MOBAST Combat Helmet (Tropentarn)</English>
+            <German>MOBAST Gefechtshelm (Tropentarn)</German>
+        </Key>
+    </Package>
+</Project>
